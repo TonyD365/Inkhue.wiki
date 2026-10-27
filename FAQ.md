@@ -6,6 +6,17 @@ No. "Hidden" means invisible to the eye, not protected. The format is public; an
 **Can I write on the printed page?**
 Yes. Handwriting over the photo still decodes, and the strokes stay in the recovered picture, just as they are on the paper. Try not to write across the black frame (it usually still works, but it's the most sensitive part).
 
+**Does it work for documents, not just photos?**
+Yes. Mostly white pages (notes, worksheets, slides) keep their highlights, colored text and charts. Inkhue notices
+when a page is mostly blank paper and keeps a faint dot pattern in every cell so the white areas carry data too.
+
+**I scanned it upside down / sideways.**
+That's fine — Inkhue tries all four orientations.
+
+**I printed a normal document and scanned it, but nothing comes back.**
+The color has to be hidden first: load the original in **Hide color**, print the black-and-white page Inkhue makes,
+then scan *that* page.
+
 **Does a photocopy work?**
 Usually not: copiers re-screen the image and destroy the dot arrangement. Scan the original print.
 

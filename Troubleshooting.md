@@ -8,7 +8,18 @@ Work down the list; most problems are in the first three.
 - Remove strong shadows or dark backgrounds touching the frame (scanner lid open, book gutter).
 - Check that the scan isn't heavily cropped or rotated by more than a few degrees.
 
-## "Color (damaged)" or no header found
+## "No hidden color"
+
+- Was the page made with Inkhue? A normal printout has nothing to reveal: load the original in **Hide color**, print
+  the page Inkhue makes, and scan that.
+- If the message mentions a low dpi, rescan at 1200 dpi (at least 600) in grayscale.
+
+## "Partly restored" / some areas stay gray
+
+Areas whose data was too damaged to correct are left in black and white instead of being filled with random color.
+Rescan more carefully, or print larger for more redundancy.
+
+## Still no color: check printing and scanning
 
 1. **Was it printed at 100 %?** "Fit to page" or a scaled PDF is the most common cause. Reprint from Inkhue's print panel with *Actual size*.
 2. **Scan resolution**: use 1200 dpi (at least 900) in grayscale.
