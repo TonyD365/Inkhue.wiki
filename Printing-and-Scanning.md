@@ -33,7 +33,7 @@ The color is carried by single printer dots, 1/600 inch apart. Everything below 
 
 | Setting | Use |
 |---|---|
-| Resolution | **600 dpi** (at least 500) |
+| Resolution | **600 dpi** (at least 400) |
 | Mode | **Grayscale** (color works too, it's just bigger) |
 | Sharpening, descreen / moiré removal, "text enhancement" | **Off** |
 | Format | PNG or TIFF; high-quality JPEG is fine |
