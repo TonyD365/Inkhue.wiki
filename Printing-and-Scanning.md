@@ -33,14 +33,14 @@ The color is carried by single printer dots, 1/600 inch apart. Everything below 
 
 | Setting | Use |
 |---|---|
-| Resolution | **1200 dpi** (at least 900) |
+| Resolution | **600 dpi** (at least 500) |
 | Mode | **Grayscale** (color works too, it's just bigger) |
 | Sharpening, descreen / moiré removal, "text enhancement" | **Off** |
 | Format | PNG or TIFF; high-quality JPEG is fine |
 
 - Keep the **whole black frame** inside the scan area, with a little white margin around it.
 - A slight tilt is fine; Inkhue straightens the page.
-- Scanning from a PDF: import it in Inkhue; it is rendered at 1200 dpi.
+- Scanning from a PDF: import it in Inkhue; it is rendered at 600 dpi.
 - Phone photos are not supported yet — a flatbed scanner is needed for dot-level detail.
 
 ## Writing on the page
